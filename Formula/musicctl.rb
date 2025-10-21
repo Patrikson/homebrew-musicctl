@@ -10,11 +10,11 @@ class Musicctl < Formula
   def install
     bin.install "bin/musicctl"
     # Nice short aliases:
-    bin.install_symlink "musicctl" => "play"
-    bin.install_symlink "musicctl" => "pause"
-    bin.install_symlink "musicctl" => "next"
-    bin.install_symlink "musicctl" => "prev"
-    bin.install_symlink "musicctl" => "info"
+    bin.install_symlink "musicctt play" => "play"
+    bin.install_symlink "musicctl pause" => "pause"
+    bin.install_symlink "musicctl next" => "next"
+    bin.install_symlink "musicctl prev" => "prev"
+    bin.install_symlink "musicctl info" => "info"
   end
 
   test do
